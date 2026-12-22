@@ -113,7 +113,7 @@ def download_metadata(taxon, fields, out_tsv, datasets_exe, log):
 # STEP 2 — Filter metadata
 # =============================================================================
 
-def filter_metadata(tsv_path, assembly_levels, cols, log):
+def filter_metadata(tsv_path, assembly_levels, cols, log, require_gcf=True):
     """
     Filter metadata by assembly level and GCF requirement.
     Returns (all_rows, filtered_rows).
@@ -148,7 +148,7 @@ def filter_metadata(tsv_path, assembly_levels, cols, log):
             n_level += 1
             continue
         acc = row.get(col_acc, "").strip()
-        if not acc.startswith("GCF"):
+        if require_gcf and not acc.startswith("GCF"):
             n_gcf += 1
             continue
         filtered.append(row)
@@ -241,6 +241,7 @@ def main():
                      "accession,assminfo-name,assminfo-level,"
                      "assmstats-number-of-scaffolds")
     cols   = cfg.get("metadata_cols", {})
+    taxon  = cfg["organism"].get("taxon_id") or cfg["organism"]["display"]
 
     # Assembly levels to include
     assembly_levels = dl_cfg.get("assembly_levels",
@@ -286,7 +287,7 @@ def main():
         log.info(f"Existing entries: {n_total}")
     else:
         n_total = download_metadata(
-            taxon        = TAXON,
+            taxon        = taxon,
             fields       = fields,
             out_tsv      = meta_tsv,
             datasets_exe = tools["datasets"],
@@ -302,12 +303,12 @@ def main():
     log.info("─" * 56)
 
     all_rows, filtered_rows = filter_metadata(
-        meta_tsv, assembly_levels, cols, log)
+        meta_tsv, assembly_levels, cols, log,
+        require_gcf=dl_cfg.get("require_gcf", True))
     write_tsv(filtered_rows, filt_tsv, log=log)
 
     col_acc    = cols.get("accession", "Assembly Accession")
-    accessions = [r[col_acc] for r in filtered_rows
-                  if r.get(col_acc, "").startswith("GCF")]
+    accessions = [r[col_acc] for r in filtered_rows if r.get(col_acc)]
     log.info(f"Accessions to download: {len(accessions)}")
 
     # ------------------------------------------------------------------
@@ -374,7 +375,7 @@ def main():
     ch_fail = sum(1 for s in chilean_status.values() if s == "FAILED")
 
     write_tsv([
-        {"item": "taxon",            "value": TAXON},
+        {"item": "taxon",            "value": taxon},
         {"item": "assembly_levels",  "value": str(assembly_levels)},
         {"item": "total_ncbi",       "value": n_total},
         {"item": "passing_filter",   "value": len(filtered_rows)},

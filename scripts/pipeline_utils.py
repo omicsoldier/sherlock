@@ -65,7 +65,33 @@ def load_config(config_path: str) -> Dict[str, Any]:
     missing  = [k for k in required if k not in cfg]
     if missing:
         raise ValueError(f"config.yaml missing keys: {missing}")
+    cfg["paths"] = resolve_paths(cfg["paths"], p.resolve().parent)
     return cfg
+
+
+def resolve_paths(paths: Dict[str, str], config_dir: Path) -> Dict[str, str]:
+    """
+    Make paths usable on any machine.
+
+    A relative path is taken from the directory holding config.yaml. An
+    absolute `project` that does not exist (e.g. another machine's home)
+    is replaced by that directory, and the paths under it follow.
+    """
+    project = Path(paths.get("project", ".")).expanduser()
+    if not project.is_absolute():
+        project = config_dir / project
+    if not project.is_dir():
+        project = config_dir
+    out = dict(paths)
+    out["project"] = str(project)
+    for key, default in (("scripts", "scripts"), ("main", "main")):
+        q = Path(paths.get(key, default)).expanduser()
+        if not q.is_absolute():
+            q = project / q
+        elif not q.is_dir() and q.name:
+            q = project / q.name      # keep the leaf, move it under project
+        out[key] = str(q)
+    return out
 
 
 # =============================================================================
