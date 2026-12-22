@@ -21,7 +21,8 @@ USAGE
         --ranking main/data/09_report/final_ranking.tsv
 
     Genomes are downloaded from NCBI into --cache unless already there.
-    Allele discrimination (tcdB clades, tcdC WT/RT027) is checked too.
+    That each spacer lies between its own RPA primers, and allele
+    discrimination (tcdB clades, tcdC WT/RT027) are checked too.
     Requires: biopython, matplotlib
 
 OUTPUT (in --out)
@@ -162,6 +163,19 @@ def locate(oligo, seq):
     return best
 
 
+def in_amplicon(d):
+    """Does the spacer site lie between the two RPA primers of its own set?"""
+    c, f, r = (d[f"{k}_inicio_CDS"] for k in ("crRNA", "FP", "RP"))
+    if "" in (c, f, r):
+        return "REVISAR: falta ubicar crRNA o primers"
+    c_end, f_end, r_end = c + d["crRNA_largo"], f + d["FP_largo"], r + d["RP_largo"]
+    if c >= f_end and c_end <= r:
+        return "OK"
+    if c >= f and c_end <= r_end:
+        return "SOLAPA PRIMER"
+    return "FUERA DEL AMPLICON"
+
+
 def place_designs(path, data):
     rows = []
     with open(path) as f:
@@ -177,7 +191,13 @@ def place_designs(path, data):
                        "spacer_en_archivo": r["guide_seq_rna"]}
                 for key, col in (("crRNA", "guide_seq_rna"),
                                  ("FP", "fp_seq"), ("RP", "rp_seq")):
-                    h = locate(r[col], seq) if r.get(col) else None
+                    # RP is searched downstream of FP (tcdA has repeats)
+                    off = 0
+                    if key == "RP" and row["FP_inicio_CDS"] != "":
+                        off = row["FP_inicio_CDS"] - 1 + flank
+                    h = locate(r[col], seq[off:]) if r.get(col) else None
+                    if h:
+                        h = (h[0], h[1] + off, h[2])
                     # position 1 = first base of the CDS
                     row[f"{key}_inicio_CDS"] = h[1] - flank + 1 if h else ""
                     row[f"{key}_largo"] = len(r.get(col) or "")
@@ -193,6 +213,7 @@ def place_designs(path, data):
                         .reverse_complement()).replace("T", "U")
                     if o == "sense" else r["guide_seq_rna"] if o == "antisense"
                     else "")
+                row["en_amplicon"] = in_amplicon(row)
                 row["mismatches_alelo_alterno"] = ""
                 row["discriminacion"] = "no aplica"
                 if t in ALTERNATE:
@@ -343,32 +364,34 @@ def page_loci(pdf, data):
 def page_targets(pdf, data, designs):
     items = [(t, ref) for t, v in TARGETS.items() for ref in v[1]]
     fig, axes = plt.subplots(len(items), 1, figsize=(11.7, 1.05 * len(items) + 1.6))
-    fig.subplots_adjust(left=0.20, right=0.97, top=0.90, bottom=0.05, hspace=1.0)
+    fig.subplots_adjust(left=0.20, right=0.97, top=0.90, bottom=0.05, hspace=0.55)
     fig.text(0.03, 0.965, "Secuencias blanco en sentido del mRNA (5'→3')",
              fontsize=15, weight="bold", color=INK)
     fig.text(0.03, 0.938, "Posición 1 = primera base del CDS.  Rojo: crRNA (número = rank).  "
-             "Violeta: amplicón RPA.", fontsize=9, color=MUTED)
+             "Violeta: amplicón RPA del mismo rank.", fontsize=9, color=MUTED)
     for ax, (t, ref) in zip(axes, items):
         gene, _, _, rxn = TARGETS[t]
         g = data[ref]["genes"][gene]
         n = g["end"] - g["start"] + 1
         arrow(ax, 1, n, 0, COLOR[rxn], head=n * 0.025, h=0.5,
               hatch="////" if g["pseudo"] else None)
-        for d in designs:
-            if (d["target"], d["referencia"]) != (t, ref):
-                continue
+        mine = [d for d in designs if (d["target"], d["referencia"]) == (t, ref)]
+        for d in mine:
+            lane = 0.12 * (int(d["rank"]) - 1)
             if "" not in (d["FP_inicio_CDS"], d["RP_inicio_CDS"]):
                 ax.plot([d["FP_inicio_CDS"], d["RP_inicio_CDS"] + d["RP_largo"]],
-                        [0.42, 0.42], color=C_PRIMER, lw=2.5, solid_capstyle="butt")
+                        [0.4 + lane] * 2, color=C_PRIMER, lw=2.2, solid_capstyle="butt")
+                ax.text(d["RP_inicio_CDS"] + d["RP_largo"] + n * 0.003, 0.4 + lane,
+                        d["rank"], va="center", fontsize=6, color=C_PRIMER)
             if d["crRNA_inicio_CDS"] != "":
                 x = d["crRNA_inicio_CDS"] + d["crRNA_largo"] / 2
-                ax.plot([x, x], [-0.25, 0.6], color=C_CRNA, lw=1.6)
-                ax.text(x, 0.64, d["rank"], ha="center", va="bottom",
-                        fontsize=7, color=C_CRNA)
+                ax.plot([x, x], [-0.25, 0.4 + lane], color=C_CRNA, lw=1.2)
+                ax.text(x + n * 0.003, 0.4 + lane, d["rank"], va="center",
+                        fontsize=6, color=C_CRNA)
         ax.text(-0.012, 0.5, f"{t} (rxn {rxn})\n{ref}, {n:,} nt", ha="right", va="center",
                 transform=ax.transAxes, fontsize=8, color=INK)
         ax.set_xlim(1, n)
-        ax.set_ylim(-0.35, 1.05)
+        ax.set_ylim(-0.35, 1.0)
         clean(ax)
     pdf.savefig(fig)
     plt.close(fig)
@@ -445,11 +468,13 @@ def main():
         for s, e, _ in page_tcdc(pdf, data):
             print(f"tcdC RT027: delecion de {e - s + 1} nt en {s}-{e}")
     bad = [d for d in designs if d["veredicto_spacer"] != "OK"
+           or d["en_amplicon"] != "OK"
            or d["discriminacion"] not in ("OK", "no aplica")]
     if designs:
         for d in bad:
             print(f"  {d['target']} rank{d['rank']} ({d['referencia']}): "
-                  f"{d['veredicto_spacer']} | {d['discriminacion']}")
+                  f"{d['veredicto_spacer']} | {d['en_amplicon']} | "
+                  f"{d['discriminacion']}")
         print(f"crRNA revisados: {len(designs)}  con observaciones: {len(bad)}")
     print(f"Salida: {args.out}")
 
