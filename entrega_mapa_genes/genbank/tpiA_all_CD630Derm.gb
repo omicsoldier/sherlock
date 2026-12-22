@@ -1,0 +1,37 @@
+LOCUS       tpiA_CD630Derm           844 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  C. difficile CD630Derm tpiA, NZ_LN614756.1:3664175-3664918(-), +/-50
+            nt.
+ACCESSION   tpiA_CD630Derm
+VERSION     tpiA_CD630Derm
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     CDS             51..794
+                     /gene="tpiA"
+                     /locus_tag="CD630DERM_RS17005"
+                     /product="triose-phosphate isomerase"
+                     /transl_table=11
+                     /translation="MRKPIIAGNWKMHKTIKEALEFVNEIKDKVNSDKVEAVICAPFTL
+                     LKDLKEATKGTNIKIGAQNMHFEEKGAFTGEVSPLMLKEIDMDYVVIGHSERRQYFNET
+                     DETVNKKVLKALEVGIDPILCVGETLEQREAGKTKDVCKVQVEKALENVLKDDLAKVVV
+                     AYEPIWAIGTGKTATAEDANDVISYIREVIKGLYGELANEVRIQYGGSVKPSNVAEIMG
+                     QSDIDGALVGGASLASNDYLDLVNF"
+ORIGIN
+        1 tattgcagca ttagataata aataaactaa tatatagagg agattgtaaa atgagaaaac
+       61 ctataattgc aggaaactgg aaaatgcata aaacaataaa agaagcttta gaatttgtaa
+      121 atgaaattaa agataaagta aattctgata aagtagaagc tgttatatgt gcaccattta
+      181 ctttattaaa ggatttaaaa gaagctacta agggtacaaa tataaagata ggtgctcaaa
+      241 atatgcactt tgaagaaaaa ggagcattta caggagaagt ttcacctctt atgttaaaag
+      301 aaatagatat ggactatgtt gtaataggac attcagaaag aagacaatac ttcaatgaaa
+      361 ctgatgaaac tgtaaacaag aaagttttaa aagcattaga agtaggaata gacccaatat
+      421 tatgtgttgg agaaacttta gaacaaagag aagctggaaa aactaaagat gtttgtaaag
+      481 ttcaagttga aaaagcttta gaaaatgttc ttaaagatga tttagcaaaa gtagttgttg
+      541 catatgagcc aatctgggct attggaactg gtaaaactgc aactgctgaa gatgctaatg
+      601 acgttatatc ttatataaga gaagttataa aaggattata tggagaatta gctaatgaag
+      661 ttagaataca atacggtgga agtgttaaac cttcaaatgt agccgaaata atgggtcaaa
+      721 gtgatataga tggagcttta gtaggtggag ctagtttagc tagtaatgat tacctagacc
+      781 ttgttaattt ctaaggagtg aaatgatgaa aaaaccagtt gctttaatta ttatggacgg
+      841 gttt
+//

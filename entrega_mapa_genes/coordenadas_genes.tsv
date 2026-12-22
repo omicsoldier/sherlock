@@ -1,0 +1,13 @@
+target_pipeline	reaccion	gen	referencia	tipo	ensamblado	contig	inicio	fin	hebra	largo_nt	GC_pct	estado	locus_tag	proteina	producto
+tcdA_all	A	tcdA	R20291	RT027, clado 2	GCF_015732555.1	NZ_CP029423.1	729431	737563	+	8133	27.3	ORF completo	CDIF27147_RS03605	WP_009892729.1	glycosylating toxin TcdA
+tcdA_all	A	tcdA	CD630Derm	RT012, clado 1	GCF_000953275.1	NZ_LN614756.1	801038	809170	+	8133	27.1	ORF completo	CD630DERM_RS03980	WP_011860904.1	glycosylating toxin TcdA
+tcdB_clade2	A	tcdB	R20291	RT027, clado 2	GCF_015732555.1	NZ_CP029423.1	720981	728081	+	7101	27.7	ORF completo	CDIF27147_RS03590	WP_009888442.1	glycosylating toxin TcdB
+tcdB_clade1	A	tcdB	CD630Derm	RT012, clado 1	GCF_000953275.1	NZ_LN614756.1	792588	799688	+	7101	27.4	ORF completo	CD630DERM_RS03965	WP_009902069.1	glycosylating toxin TcdB
+rpoB_all	A	rpoB	R20291	RT027, clado 2	GCF_015732555.1	NZ_CP029423.1	99300	103016	+	3717	33.5	ORF completo	CDIF27147_RS00655	WP_009887876.1	DNA-directed RNA polymerase subunit beta
+rpoB_all	A	rpoB	CD630Derm	RT012, clado 1	GCF_000953275.1	NZ_LN614756.1	95455	99171	+	3717	33.3	ORF completo	CD630DERM_RS00625	WP_003436174.1	DNA-directed RNA polymerase subunit beta
+tcdC_wt	B	tcdC	CD630Derm	RT012, clado 1	GCF_000953275.1	NZ_LN614756.1	809505	810203	-	699	32.2	ORF completo	CD630DERM_RS03985	WP_011860905.1	glycosylating toxin anti-sigma factor TcdC
+tcdC_junction	B	tcdC	R20291	RT027, clado 2	GCF_015732555.1	NZ_CP029423.1	737898	738577	-	680	31.9	pseudogen (frameshift)	CDIF27147_RS03610		glycosylating toxin anti-sigma factor TcdC
+cdtA_groupA	B	cdtA	R20291	RT027, clado 2	GCF_015732555.1	NZ_CP029423.1	2933490	2934881	+	1392	27.5	ORF completo	CDIF27147_RS13630	WP_009890822.1	ADP-ribosylating binary toxin enzymatic subunit CdtA
+cdtB_groupA	B	cdtB	R20291	RT027, clado 2	GCF_015732555.1	NZ_CP029423.1	2934934	2937564	+	2631	29.2	ORF completo	CDIF27147_RS13635	WP_009890823.1	ADP-ribosylating binary toxin binding subunit CdtB
+tpiA_all	B	tpiA	R20291	RT027, clado 2	GCF_015732555.1	NZ_CP029423.1	3624865	3625608	-	744	30.8	ORF completo	CDIF27147_RS16455	WP_009891583.1	triose-phosphate isomerase
+tpiA_all	B	tpiA	CD630Derm	RT012, clado 1	GCF_000953275.1	NZ_LN614756.1	3664175	3664918	-	744	30.8	ORF completo	CD630DERM_RS17005	WP_011861867.1	triose-phosphate isomerase

@@ -1,0 +1,36 @@
+LOCUS       tcdC_CD630Derm           799 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  C. difficile CD630Derm tcdC, NZ_LN614756.1:809505-810203(-), +/-50
+            nt.
+ACCESSION   tcdC_CD630Derm
+VERSION     tcdC_CD630Derm
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     CDS             51..749
+                     /gene="tcdC"
+                     /locus_tag="CD630DERM_RS03985"
+                     /product="glycosylating toxin anti-sigma factor TcdC"
+                     /transl_table=11
+                     /translation="MFSKKNDGNEFSNEGKGSSKKIIKFFKSTKGIALLAFILGVFFGN
+                     ISSPACSEDHEEVISNQTSVIDSQKTEIETLNSKLSDAEPWFKMKDDEKKAIEAENQRK
+                     AEEAKKAEEAKKAEEQRKKEEEEKKGYDTGITYDQLARTPDDYKYKKVKFEGKVIQVIE
+                     DGDEVQIRLAVSGNYDKVVLCSYKKSITPSRVLEDDYITIRGISAGTITYESTMGGNIT
+                     IPGIAVEKIN"
+ORIGIN
+        1 agtttttaac ttttaaaata aaatatatct aataaaaggg agattgtatt atgttttcta
+       61 aaaaaaatga tggtaacgaa tttagtaatg aaggaaaagg aagctctaag aaaataatta
+      121 aattctttaa gagcacaaag ggtattgctc tactggcatt tattttaggc gtgttttttg
+      181 gcaatatatc ctcaccagct tgttctgaag accatgagga ggtcatttct aaccaaacat
+      241 cagttataga ttctcaaaaa acagaaatag aaactttaaa tagcaaattg tctgatgctg
+      301 aaccatggtt caaaatgaaa gacgacgaaa agaaagctat tgaagctgaa aatcaacgta
+      361 aagctgaaga agctaaaaaa gctgaagaag ctaaaaaggc tgaagaacaa cgcaaaaaag
+      421 aagaagagga gaagaaagga tatgatactg gtattactta tgaccaatta gctagaacac
+      481 ctgatgatta taagtacaaa aaggtaaaat ttgaaggtaa ggttattcaa gttattgaag
+      541 atggtgatga ggtgcaaata agattagctg tgtctggaaa ttatgataag gttgtactat
+      601 gtagttataa aaaatcaata actccttcaa gagtattaga ggatgattac ataactataa
+      661 gaggtataag tgctggaact ataacttatg aatcaactat gggtggaaat ataactatac
+      721 cagggatagc tgtagagaaa attaattaat attgttttgt attatagtta atattttata
+      781 ttatagtcaa tatgtttaa
+//

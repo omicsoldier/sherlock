@@ -1,0 +1,34 @@
+LOCUS       tcdC_R20291             1080 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  C. difficile R20291 tcdC, NZ_CP029423.1:737898-738577(-), +/-200 nt.
+ACCESSION   tcdC_R20291
+VERSION     tcdC_R20291
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     gene            201..880
+                     /gene="tcdC"
+                     /locus_tag="CDIF27147_RS03610"
+                     /product="glycosylating toxin anti-sigma factor TcdC"
+                     /pseudo=""
+ORIGIN
+        1 ccttcaagaa aattatatta taatctgaca tttttacctc atttttcaaa atatattgaa
+       61 tcttcttgat ttattttgta aaattatgct taggggaaat atattttagg aaaatatgaa
+      121 tatataattt ttagtcaact agttatttta agtttttaaa ttttaaaata aaatatatct
+      181 aataaaaggg agattgtatt atgttttcta aaaaaaatga gggtaacgaa tttagtaatg
+      241 aaagaaaagg aagctctaag aaaataatta aattctttaa gagcacaaag gatattgctc
+      301 tactggcatt tattttggtg tgttttttgg caatatatcc tcaccagctt gttctgaaga
+      361 ccatgaggag gtcatttcta atcaaacatc agttatagat tctcaaaaaa cagaaataga
+      421 aactttaaat agcaaattgt ctgatgctga accatggttc aaaatgaaag acgacgaaaa
+      481 gaaagctatt gaagctgaaa atcaacgtaa agctgaagaa gctaaaaagg ctgaagaaca
+      541 acgtaaaaaa gaagaagaag agaagaaagg atatgatact ggtattactt atgaccaatt
+      601 agctagaaca cctgatgatt ataagtacaa aaaggtaaaa tttgaaggta aggttattca
+      661 agttattgaa gatggtgatg aggtgcaaat aagattagct gtgtctggaa attatgataa
+      721 ggtcgtacta tgtagttata aaaaatcaat aactccttca agagtgttag aggatgatta
+      781 cataactata agaggtataa gtgctggaac tataacttat gaatcaacta tgggtggaaa
+      841 aataaccata ccagggatag ctgtagagaa aattaattaa tattgttttg tattatagtt
+      901 aatattttat attatagtca atatgtttaa agatgttttt ataattgcaa ataaacagtt
+      961 acaaggctct aaattagttt ttgcttttag catattatct attttctatc aactattaat
+     1021 tatttagtat taatatttcc atatatgaat tttattataa aatagtcaag aataatagat
+//

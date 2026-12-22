@@ -1,0 +1,37 @@
+LOCUS       tpiA_R20291              844 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  C. difficile R20291 tpiA, NZ_CP029423.1:3624865-3625608(-), +/-50
+            nt.
+ACCESSION   tpiA_R20291
+VERSION     tpiA_R20291
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     CDS             51..794
+                     /gene="tpiA"
+                     /locus_tag="CDIF27147_RS16455"
+                     /product="triose-phosphate isomerase"
+                     /transl_table=11
+                     /translation="MRKPIIAGNWKMHKTIKEALEFVNEVKDKVNSDKVEAVICAPFTL
+                     LKDLKEATKGTNIKIGAQNMHFEEKGAFTGEVSPLMLKEIDMDYVVIGHSERRQYFNET
+                     DETVNKKVLKALEVGIDPILCVGETLEQREAGKTKDVCKVQVEKALENVLKDDLSKVVV
+                     AYEPIWAIGTGKTATAEDANDVISYIREVIKGLYGELANEVRIQYGGSVKPSNVAEIMG
+                     QSDIDGALVGGASLASNDYLDLVNF"
+ORIGIN
+        1 tattgcagca ttagataata aataaactaa tatatagagg agattgtaaa atgagaaaac
+       61 ctataattgc aggaaactgg aaaatgcata aaacaataaa agaagcttta gaatttgtaa
+      121 atgaagttaa agataaagta aattctgata aagtagaagc tgttatatgt gcaccattta
+      181 ctttattaaa ggatttaaaa gaagctacta agggtacaaa tataaagata ggtgctcaaa
+      241 atatgcactt tgaagaaaaa ggagcattta caggagaagt ttcacctctt atgttaaaag
+      301 aaatagatat ggactatgtt gtaataggac attcagaaag aagacaatac ttcaatgaaa
+      361 ctgatgaaac tgtaaacaag aaagttttaa aagcattaga agtaggaata gacccaatat
+      421 tatgtgttgg agaaacttta gaacaaagag aagctggaaa aactaaagat gtttgtaaag
+      481 ttcaagttga aaaagcttta gaaaatgttc ttaaagatga tttatcaaaa gtagttgttg
+      541 catatgagcc aatctgggct attggaactg gtaaaactgc aactgctgaa gatgctaatg
+      601 acgttatatc ttatataaga gaagttataa aaggattata tggagaatta gctaatgaag
+      661 ttagaataca atacggtgga agtgttaaac cttcaaatgt agccgaaata atgggtcaaa
+      721 gtgatataga tggagcttta gtaggtggag ctagtttagc tagtaatgat tacctagacc
+      781 ttgttaattt ctaaggagtg aaatgatgaa aaaaccagtt gctttaatta ttatggacgg
+      841 gttt
+//

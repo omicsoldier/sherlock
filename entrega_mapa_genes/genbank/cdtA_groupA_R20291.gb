@@ -1,0 +1,52 @@
+LOCUS       cdtA_R20291             1492 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  C. difficile R20291 cdtA, NZ_CP029423.1:2933490-2934881(+), +/-50
+            nt.
+ACCESSION   cdtA_R20291
+VERSION     cdtA_R20291
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     CDS             51..1442
+                     /gene="cdtA"
+                     /locus_tag="CDIF27147_RS13630"
+                     /product="ADP-ribosylating binary toxin enzymatic subunit
+                     CdtA"
+                     /transl_table=11
+                     /translation="MKKFRKHKRISNCISILLILYLTLGGLLPNNIYAQDLQSYSEKVC
+                     NTTYKAPIERPEDFLKDKEKAKEWERKEAERIEQKLERSEKEALESYKKDSVEISKYSQ
+                     TRNYFYDYQIEANSREKEYKELRNAISKNKIDKPMYVYYFESPEKFAFNKVIRTENQNE
+                     ISLEKFNEFKETIQNKLFKQDGFKDISLYEPGKGDEKPTPLLMHLKLPRNTGMLPYTNT
+                     NNVSTLIEQGYSIKIDKIVRIVIDGKHYIKAEASVVSSLDFKDDVSKGDSWGKANYNDW
+                     SNKLTPNELADVNDYMRGGYTAINNYLISNGPVNNPNPELDSKITNIENALKREPIPTN
+                     LTVYRRSGPQEFGLTLTSPEYDFNKLENIDAFKSKWEGQALSYPNFISTSIGSVNMSAF
+                     AKRKIVLRITIPKGSPGAYLSAIPGYAGEYEVLLNHGSKFKINKIDSYKDGTITKLIVD
+                     ATLIP"
+ORIGIN
+        1 ataaattaaa gttcaagagt taattaaact aatattggga gggagaataa atgaaaaaat
+       61 ttaggaaaca taaaaggatt agtaattgta tatctatatt gttgatatta tatctaactt
+      121 taggtggttt gttacctaat aacatttatg cacaagactt acaaagctat agtgaaaaag
+      181 tttgcaatac tacttacaag gctcctatag aaagaccaga agattttctt aaagataaag
+      241 aaaaggctaa agaatgggaa agaaaagaag cagaaagaat agagcaaaaa cttgaaagat
+      301 ctgaaaaaga agcattagaa tcatataaaa aagattctgt agaaataagt aaatattctc
+      361 agacaagaaa ttatttttat gattatcaaa tagaagcaaa ttctcgagaa aaagaatata
+      421 aagaacttcg aaatgctata tcaaaaaata aaatagataa acctatgtat gtctattatt
+      481 ttgaatctcc agaaaaattt gcatttaata aagtaataag aacagaaaat caaaacgaaa
+      541 tttcattaga aaaatttaat gagtttaaag aaactataca aaacaaatta tttaagcaag
+      601 atggatttaa agatatttct ttatatgaac ctggaaaagg tgatgaaaaa cctacaccat
+      661 tacttatgca cttaaaatta cctagaaata ctggtatgtt accatataca aatactaaca
+      721 atgtaagtac attaatagag caaggatata gtataaaaat agataaaatt gttcgtatag
+      781 ttatagatgg gaagcactat attaaagcag aagcatctgt tgtaagtagt cttgatttta
+      841 aagatgatgt aagtaagggg gattcttggg gtaaagcaaa ttataatgat tggagtaata
+      901 aattaacacc taatgaactt gctgatgtaa atgattatat gcgtggagga tatactgcaa
+      961 ttaataatta tttaatatca aatggtccag taaataatcc taacccagaa ttagattcta
+     1021 aaatcacaaa cattgaaaat gcattaaaac gtgaacctat tccaactaat ttaactgtat
+     1081 atagaagatc tggtcctcaa gaatttggtt taactcttac ttcccctgaa tatgatttta
+     1141 acaaactaga aaatatagat gcttttaaat caaaatggga aggacaagca ctgtcttatc
+     1201 caaactttat tagtactagt attggtagtg tgaatatgag tgcatttgct aaaagaaaaa
+     1261 tagtactacg tataactata cctaaaggtt ctcctggagc ttatctatca gctattccag
+     1321 gttatgcagg tgaatatgaa gtgcttttaa atcatggaag caaatttaaa atcaataaaa
+     1381 ttgattctta caaagatggt actataacaa aattaattgt tgatgcaaca ttgatacctt
+     1441 aatatttttt cacataaata atttaatatt tttcaaattt aaggaggaga aa
+//

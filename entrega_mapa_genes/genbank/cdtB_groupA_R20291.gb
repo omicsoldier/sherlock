@@ -1,0 +1,80 @@
+LOCUS       cdtB_R20291             2731 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  C. difficile R20291 cdtB, NZ_CP029423.1:2934934-2937564(+), +/-50
+            nt.
+ACCESSION   cdtB_R20291
+VERSION     cdtB_R20291
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     CDS             51..2681
+                     /gene="cdtB"
+                     /locus_tag="CDIF27147_RS13635"
+                     /product="ADP-ribosylating binary toxin binding subunit
+                     CdtB"
+                     /transl_table=11
+                     /translation="MKIQMRNKKVLSFLTLTAIVSQALVYPVYAQTSTSNHSNKKKEIV
+                     NEDILPNNGLMGYYFTDEHFKDLKLMAPIKDGNLKFEEKKVDKLLDKDKSDVKSIRWTG
+                     RIIPSKDGEYTLSTDRDDVLMQVNTESTISNTLKVNMKKGKEYKVRIELQDKNLGSIDN
+                     LSSPNLYWELDGMKKIIPEENLFLRDYSNIEKDDPFIPNNNFFDPKLMSDWEDEDLDTD
+                     NDNIPDSYERNGYTIKDLIAVKWEDSFAEQGYKKYVSNYLESNTAGDPYTDYEKASGSF
+                     DKAIKTEARDPLVAAYPIVGVGMEKLIISTNEHASTDQGKTVSRATTNSKTESNTAGVS
+                     VNVGYQNGFTANVTTNYSHTTDNSTAVQDSNGESWNTGLSINKGESAYINANVRYYNTG
+                     TAPMYKVTPTTNLVLDGDTLSTIKAQENQIGNNLSPGDTYPKKGLSPLALNTMDQFSSR
+                     LIPINYDQLKKLDAGKQIKLETTQVSGNFGTKNSSGQIVTEGNSWSDYISQIDSISASI
+                     ILDTENESYERRVTAKNLQDPEDKTPELTIGEAIEKAFGATKKDGLLYFNDIPIDESCV
+                     ELIFDDNTANKIKDSLKTLSDKKIYNVKLERGMNILIKTPTYFTNFDDYNNYPSTWSNV
+                     NTTNQDGLQGSANKLNGETKIKIPMSELKPYKRYVFSGYSKDPLTSNSIIVKIKAKEEK
+                     TDYLVPEQGYTKFSYEFETTEKDSSNIEITLIGSGTTYLDNLSITELNSTPEILDEPEV
+                     KIPTDQEIMDAHKIYFADLNFNPSTGNTYINGMYFAPTQTNKEALDYIQKYRVEATLQY
+                     SGFKDIGTKDKEMRNYLGDPNQPKTNYVNLRSYFTGGENIMTYKKLRIYAITPDDRELL
+                     VLSVD"
+ORIGIN
+        1 ttttttcaca taaataattt aatatttttc aaatttaagg aggagaaaca atgaaaatac
+       61 aaatgaggaa taaaaaggta ttaagttttt taacacttac agctatagtt agtcaagcac
+      121 tagtatatcc tgtatatgct caaactagta caagtaatca ttctaataag aaaaaagaaa
+      181 ttgtaaatga agatatactc ccaaacaatg gattaatggg atattatttc acagatgagc
+      241 actttaaaga tttaaaatta atggcaccca taaaagatgg taatttaaaa tttgaagaaa
+      301 agaaagtaga taaacttctg gataaagaca aatcagatgt aaaatctata cgatggacag
+      361 gaagaataat tccttctaag gatggtgaat atacattatc aactgataga gatgatgtct
+      421 taatgcaagt aaatactgag agtactatat caaatacact taaagttaat atgaaaaagg
+      481 gtaaagaata taaagttaga atagagctac aagataaaaa tttaggttca atagataatt
+      541 tatcatcacc taatctttat tgggaattag atggtatgaa gaaaattata ccagaagaaa
+      601 atttattctt aagagattat tctaatatag aaaaagatga tccatttatc ccaaataaca
+      661 atttctttga cccaaagttg atgtctgatt gggaagacga agatttggat acagataatg
+      721 ataatatacc agattcatat gaacgaaatg gatatactat taaggactta attgcagtta
+      781 agtgggaaga tagttttgca gaacaaggct ataagaaata tgtatcaaat tatttagagt
+      841 caaatactgc tggagatcca tatacagatt atgaaaaagc ttcaggttct tttgacaagg
+      901 ctataaagac tgaagcaaga gatccgttag ttgcagcata tccaattgtt ggagtaggta
+      961 tggaaaaatt aattatatct acaaatgaac atgcctctac tgatcaaggt aaaactgttt
+     1021 ccagagctac tactaacagt aaaactgaat ctaatacagc tggtgtgtct gttaatgtag
+     1081 gatatcaaaa tggattcaca gctaatgtaa ctacaaatta ttcccataca acagataatt
+     1141 caactgctgt tcaagatagt aatggagaat catggaatac tggattaagt ataaacaaag
+     1201 gagaatctgc atatataaat gcaaatgtta gatattacaa cacaggtact gcacctatgt
+     1261 acaaagtgac accaacaaca aatttagtgt tagatggaga tacattatca actatcaaag
+     1321 cacaagaaaa tcaaattggc aataatctat ctcctggaga tacttatccc aaaaaagggc
+     1381 tttcacctct agctcttaac acaatggatc aatttagctc tagactgatt cctataaatt
+     1441 atgatcaatt aaaaaaatta gatgctggaa agcaaattaa attagaaaca acacaagtaa
+     1501 gtggaaattt tggtacaaaa aatagttctg gacaaatagt aacagaagga aatagttggt
+     1561 cagactatat aagtcaaatt gacagtattt ctgcatctat tatattagat acagagaatg
+     1621 aatcttacga aagaagagtt actgctaaaa atttacagga tccagaagat aaaacacctg
+     1681 aacttacaat tggagaagca attgaaaaag cttttggcgc tactaaaaaa gatggtttgt
+     1741 tatattttaa tgatatacca atagatgaaa gttgtgttga actcatattt gatgataata
+     1801 cagccaataa gattaaagat agtttaaaaa ctttgtctga taaaaagata tataatgtta
+     1861 aacttgaaag aggaatgaat atacttataa aaacaccaac ttactttact aattttgatg
+     1921 attataataa ttaccctagt acatggagta atgtcaatac tacgaatcaa gatggtttac
+     1981 aaggctcagc aaataaatta aatggtgaga cgaagattaa aatccctatg tctgagctaa
+     2041 aaccttataa acgttatgtt tttagtggat attcaaagga tcctttaaca tctaattcaa
+     2101 taattgtaaa gataaaagca aaagaagaga aaacggatta tttggtacca gaacaaggat
+     2161 atacaaaatt tagttatgaa tttgaaacta ctgaaaaaga ttcttctaat atagagataa
+     2221 cattaattgg tagtggtaca acatacttag ataacttatc tattacagag ctaaatagta
+     2281 ctcctgaaat acttgatgaa ccagaagtta aaattccaac tgaccaagaa ataatggatg
+     2341 cacataaaat atattttgca gatttaaatt ttaatccaag tacaggaaat acttatataa
+     2401 atggtatgta ttttgcacca acacaaacta ataaagaagc tctcgattat atccaaaaat
+     2461 atagagttga agctacttta caatattctg gatttaaaga tattggaact aaagataaag
+     2521 aaatgcgtaa ttatttagga gatccaaatc agcctaaaac taattatgtt aatcttagga
+     2581 gttattttac aggtggagaa aatattatga catacaagaa attaagaata tatgcaatta
+     2641 ctccagacga tagagagtta ttagttctta gtgttgatta gtatcaaatg atttaaattt
+     2701 gtccccacaa tacaatatat atttacctta t
+//
