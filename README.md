@@ -1,3 +1,13 @@
+> ## 📦 This repository is archived — development moved to [sherlock_v2](https://github.com/omicsoldier/sherlock_v2)
+>
+> The final version of this pipeline lives in
+> **[omicsoldier/sherlock_v2](https://github.com/omicsoldier/sherlock_v2)**.
+> The code below is kept as a record of the first design round and is no longer
+> maintained.
+>
+> *Repositorio archivado. La versión final está en
+> [omicsoldier/sherlock_v2](https://github.com/omicsoldier/sherlock_v2).*
+
 # SHERLOCK crRNA Design Pipeline v2.0
 
 <img width="1024" height="559" alt="imagen" src="https://github.com/user-attachments/assets/8a0efa24-a0c7-4174-8614-287f77d2f08a" />
